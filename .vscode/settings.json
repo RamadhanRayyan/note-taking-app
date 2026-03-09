@@ -1,0 +1,11 @@
+{
+    "tailwindCSS.experimental.configFile": {
+        "apps/platform/**": "apps/platform/src/styles.css",
+        "packages/ui/**": "packages/ui/src/globals.css"
+    },
+    "tailwindCSS.includeLanguages": {
+        "typescriptreact": "html",
+        "javascriptreact": "html"
+    },
+    "tailwindCSS.emmetCompletions": true
+}
